@@ -1,6 +1,6 @@
 # Tallyprime-mcp
 
-**tallyprime-mcp** is a local [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that connects an AI assistant (for example Claude Desktop) to **TallyPrime** on your Windows PC.
+**Tallyprime-mcp** is a local [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that connects an AI assistant (for example Claude Desktop) to **TallyPrime** on your Windows PC.
 
 It talks to Tally over the **XML port** (usually `9000`). The assistant can then read company data, create or change masters and vouchers, and format results as tables or charts — without you clicking through every Tally screen by hand.
 
