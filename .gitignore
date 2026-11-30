@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# Local scripts and Tally sample data
+scripts/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
