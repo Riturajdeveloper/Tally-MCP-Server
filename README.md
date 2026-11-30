@@ -1,4 +1,4 @@
-# tallyprime-mcp
+# Tallyprime-mcp
 
 **tallyprime-mcp** is a local [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that connects an AI assistant (for example Claude Desktop) to **TallyPrime** on your Windows PC.
 
